@@ -16,9 +16,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from usuarios.views import hello_world
+from usuarios.views import index
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', hello_world, name="hello_world"),
+    path('', index, name="index"),
 ]
